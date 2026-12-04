@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%95%AF%EF%B8%8F%3C/text%3E%3C/svg%3E" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>烛语实验室 · 蜡烛燃烧仿真系统</title>
+  </head>
+  <body>
+    <div id="app">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark">🕯️</span>
+          <div>
+            <div class="brand-title">烛语实验室</div>
+            <div class="brand-sub">燃烧 · 熔池 · 配方仿真</div>
+          </div>
+        </div>
+        <nav id="nav"></nav>
+        <div class="sidebar-foot">
+          <div id="gpu-badge" class="gpu-badge">检测 WebGPU 中…</div>
+          <div class="ver">v1.0 · 数据保存在本地 IndexedDB</div>
+        </div>
+      </aside>
+      <main id="view" class="view"></main>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
